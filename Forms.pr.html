@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Реєстрація користувача</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f3f3f3;
+    }
+
+    header {
+      background: linear-gradient(135deg, #4CAF50, #2e7d32);
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 32px;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 18px;
+    }
+
+    .form-container {
+      max-width: 400px;
+      margin: 40px auto;
+      padding: 20px;
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      font-size: 22px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+
+    input, select, button {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    input[type="radio"], input[type="checkbox"] {
+      width: auto;
+      margin-right: 5px;
+    }
+
+    button {
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #45a049;
+    }
+
+    .gender {
+      margin-bottom: 15px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #2e7d32;
+      color: white;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+ 
+  <header>
+    <h1>Реєстрація користувача</h1>
+    <p>Заповніть форму, щоб створити обліковий запис</p>
+  </header>
+
+  <main>
+    <div class="form-container">
+      <h2>Форма реєстрації</h2>
+      <form>
+        <label for="firstname">Ім’я</label>
+        <input type="text" id="firstname" name="firstname" placeholder="Введіть ім’я" required>
+
+        <label for="lastname">Прізвище</label>
+        <input type="text" id="lastname" name="lastname" placeholder="Введіть прізвище" required>
+
+        <label for="dob">Дата народження</label>
+        <input type="date" id="dob" name="dob" required>
+
+        <div class="gender">
+          <label>Стать:</label>
+          <input type="radio" id="male" name="gender" value="Чоловік" required>
+          <label for="male">Чоловік</label>
+          <input type="radio" id="female" name="gender" value="Жінка">
+          <label for="female">Жінка</label>
+        </div>
+
+        <label for="email">Електронна пошта</label>
+        <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+
+        <label for="password">Пароль</label>
+        <input type="password" id="password" name="password" required>
+
+        <label for="confirm-password">Підтвердження пароля</label>
+        <input type="password" id="confirm-password" name="confirm-password" required>
+
+        <label for="country">Країна проживання</label>
+        <select id="country" name="country" required>
+        <option value="">Оберіть країну</option>
+        <option value="ukraine">Україна</option>
+        <option value="poland">Польща</option>
+        <option value="germany">Німеччина</option>
+        <option value="other">Інша</option>
+        </select>
+
+        <label for="phone">Номер телефону</label>
+        <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="0971234567" required>
+
+        <label>
+          <input type="checkbox" name="agreement" required> Я погоджуюсь з правилами користування сайтом
+        </label>
+
+        <button type="submit">Зареєструватися</button>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 Oleksandra Romanich  Усі права захищені</p>
+  </footer>
+</body>
+</html>
